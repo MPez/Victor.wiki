@@ -20,7 +20,7 @@ To make your own project you need a source file and a **make** file. It follows 
 
 
 
-To generate the corresponding executable you can use the following '''make''' file.
+To generate the corresponding executable you can use the following **make** file.
 
     #------------------------------------------------------------------------------
     #
