@@ -20,7 +20,7 @@ The simplest way to load a CIF into a **Protein object** is:
        prot.load(cl);         // creates the Protein object
     }
 
-A complete explanation about generating new projects is available in the corresponding [[tutorial#Create a new project|tutorial]] section.
+A complete explanation about generating new projects is available in the corresponding [Creating a new project](https://github.com/MPez/Victor/wiki/Tutorial) section.
 
 # Writing a CIF file (CifSaver)
 
