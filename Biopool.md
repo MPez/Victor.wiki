@@ -5,20 +5,18 @@ To make your own project you need a source file and a **make** file. It follows 
     #include <Protein.h>
     #include <iostream>
 
+    using namespace Victor;
     using namespace Victor::Biopool;
-    using namespace Victor; 
 
-    int main( int argc, char* argv[] ) {
+    int main(int argc, char* argv[]) {
 
        string inputFile = "MyPdbFile.cif";
-       ifstream inFile( inputFile.c_str() );
+       ifstream inFile(inputFile.c_str());
        CifLoader cl(inFile);    // creates the CifLoader object
 
        Protein prot;            
-       prot.load( cl );         // creates the Protein object
+       prot.load(cl);         // creates the Protein object
     }
-
-
 
 To generate the corresponding executable you can use the following **make** file.
 
