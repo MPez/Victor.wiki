@@ -33,7 +33,17 @@ The _999_ value doesn't modify the angle and the _-1_ value forces the terminati
 
 ## Moving the protein residues (CifMover)
 
+
+
 ## Shifting the protein residues (CifShifter)
+
+This apps allows to shift all residues in file by fixed offset:
+* positive residue
+* negative residue
+* positive atom
+* negative atom
+
+The output is the protein with all the residues sequence number shifted by the given offset.
 
 ## Adding missing oxygen atoms (CifCorrector)
 
