@@ -1,5 +1,5 @@
 ## Reading and writing CIF/PDB files (**CifReaderWriter**)
-This apps allows to read and wirte both file formats (CIF and PDB) using few options. The main function is to convert a PDB file in a CIF file or vice versa.
+This app allows to read and wirte both file formats (CIF and PDB) using few options. The main function is to convert a PDB file in a CIF file or vice versa.
 
 Write in the console:
 
@@ -16,7 +16,7 @@ to convert a CIF in PDB.
 It is also possible to use the same file format for input and output file, but in this case the result is a filter of the input file with the information stored by Biopool library.
 
 ## Editing CIF file (**CifEditor**)
-This apps allows sequential manipulation of protein structure backbone torsion angles.
+This app allows sequential manipulation of protein structure backbone torsion angles.
 It has only two parameters which are the input and output files:
 
     CifEditor input.cif output.cif
@@ -37,7 +37,7 @@ The _999_ value doesn't modify the angle and the _-1_ value forces the terminati
 
 ## Shifting the protein residues (CifShifter)
 
-This apps allows to shift all residues in file by fixed offset:
+This app allows to shift all residues in file by fixed offset:
 * positive residue
 * negative residue
 * positive atom
@@ -47,6 +47,14 @@ The output is the protein with all the residues sequence number shifted by the g
 
 ## Adding missing oxygen atoms (CifCorrector)
 
+This app adds missing oxygen atoms to protein structure backbones if is necessary.
+It is sufficient to run the app with the input file:
+
+    CifCorrector input.cif
+
+The protein is loaded, modified and writed in the same input file.
+
 ## Convert CIF file into SEQ file (Cif2Seq)
+
 
 ## Get the secondary structure (CifSecondary, Cif2Secondary)
