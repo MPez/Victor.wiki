@@ -17,3 +17,26 @@ It is also possible to use the same file format for input and output file, but i
 
 ## Editing CIF file (**CifEditor**)
 This apps allows sequential manipulation of protein structure backbone torsion angles.
+It has only two parameters which are the input and output files:
+
+    CifEditor input.cif output.cif
+
+When started, it loads the protein present in the input file and first asks to the user to choose an aminoacid to modify and then asks to change the angles values:
+
+    Aminoacid# or -1: 1
+         1  ILE
+    Phi=   -77.5058  new phi or 999:   999
+    Psi=   110.298   new psi or 999:   999
+    Omega= -178.945  new omega or 999: 999
+
+The _999_ value doesn't modify the angle and the _-1_ value forces the termination of the apps.
+
+## Moving the protein residues (CifMover)
+
+## Shifting the protein residues (CifShifter)
+
+## Adding missing oxygen atoms (CifCorrector)
+
+## Convert CIF file into SEQ file (Cif2Seq)
+
+## Get the secondary structure (CifSecondary, Cif2Secondary)
