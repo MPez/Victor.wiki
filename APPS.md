@@ -31,22 +31,20 @@ When started, it loads the protein present in the input file and first asks to t
 
 The _999_ value doesn't modify the angle and the _-1_ value forces the termination of the apps.
 
-## Moving the protein residues (CifMover)
-
-
-
 ## Shifting the protein residues (CifShifter)
-
 This app allows to shift all residues in file by fixed offset:
 * positive residue
 * negative residue
 * positive atom
 * negative atom
 
+Each value is specified passing an option in the command line; an example to run the app is the next:
+
+    CifShifter -i input.cif -o output.cif -p 5
+
 The output is the protein with all the residues sequence number shifted by the given offset.
 
 ## Adding missing oxygen atoms (CifCorrector)
-
 This app adds missing oxygen atoms to protein structure backbones if is necessary.
 It is sufficient to run the app with the input file:
 
@@ -54,7 +52,14 @@ It is sufficient to run the app with the input file:
 
 The protein is loaded, modified and writed in the same input file.
 
-## Convert CIF file into SEQ file (Cif2Seq)
-
-
 ## Get the secondary structure (CifSecondary, Cif2Secondary)
+This apps is build to get the protein secondary structure in three different ways:
+1. the first (inaccurate) is just parsing the HELIX and SHEET fields in the PDB file,
+2. the second is to infer the secondary structure from torsional angles,
+3. the third is to use an implementation of the DSSP algorithm.
+
+The app has many option, this is an example:
+
+    CifSecondary -i input.cif -o output.cif -s 3
+
+In this case the option _s_ specify to use the DSSP algorithm to find the secondary structure.
