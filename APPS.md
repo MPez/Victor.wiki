@@ -52,7 +52,7 @@ It is sufficient to run the app with the input file:
 
 The protein is loaded, modified and writed in the same input file.
 
-## Get the secondary structure (CifSecondary, Cif2Secondary)
+## Get the secondary structure (CifSecondary)
 This apps is build to get the protein secondary structure in three different ways:
 1. the first (inaccurate) is just parsing the HELIX and SHEET fields in the PDB file,
 2. the second is to infer the secondary structure from torsional angles,
